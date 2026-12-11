@@ -109,6 +109,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0042-trapping-rain-water/) | Hard |
+| [0070-climbing-stairs](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0070-climbing-stairs/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -145,6 +146,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0002-add-two-numbers/) | Medium |
 | [0066-plus-one](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0066-plus-one/) | Easy |
+| [0070-climbing-stairs](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0202-happy-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -162,4 +164,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0185-department-top-three-salaries](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0185-department-top-three-salaries/) | Hard |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
