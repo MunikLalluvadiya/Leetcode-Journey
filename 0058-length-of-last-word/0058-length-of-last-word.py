@@ -7,7 +7,8 @@ class Solution:
             if s[i] == " ":
                 if len(word) != 0:
                     lis.append(word)
-                word = ""
+                    word = ""
+
 
             elif i+1 == len(s):
                 word += s[i]
