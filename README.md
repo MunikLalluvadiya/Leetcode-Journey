@@ -14,6 +14,7 @@
 | [0771-jewels-and-stones](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0771-jewels-and-stones/) | Easy |
 | [0844-backspace-string-compare](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0844-backspace-string-compare/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1108-defanging-an-ip-address/) | Easy |
+| [1496-path-crossing](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1496-path-crossing/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -59,6 +60,7 @@
 | [0205-isomorphic-strings](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0205-isomorphic-strings/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0771-jewels-and-stones](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0771-jewels-and-stones/) | Easy |
+| [1496-path-crossing](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1496-path-crossing/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
