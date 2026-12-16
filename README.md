@@ -15,6 +15,7 @@
 | [0844-backspace-string-compare](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0844-backspace-string-compare/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1496-path-crossing](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1496-path-crossing/) | Easy |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -157,6 +158,7 @@
 | [0066-plus-one](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0202-happy-number/) | Easy |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
