@@ -152,6 +152,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0136-single-number/) | Easy |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -160,6 +161,7 @@
 | [0066-plus-one](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0202-happy-number/) | Easy |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
