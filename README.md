@@ -12,6 +12,7 @@
 | [0394-decode-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0394-decode-string/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0771-jewels-and-stones](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0771-jewels-and-stones/) | Easy |
+| [0806-number-of-lines-to-write-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0806-number-of-lines-to-write-string/) | Easy |
 | [0844-backspace-string-compare](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0844-backspace-string-compare/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1496-path-crossing](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1496-path-crossing/) | Easy |
@@ -47,6 +48,7 @@
 | [0495-teemo-attacking](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0495-teemo-attacking/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0739-daily-temperatures](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0739-daily-temperatures/) | Medium |
+| [0806-number-of-lines-to-write-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0806-number-of-lines-to-write-string/) | Easy |
 | [1260-shift-2d-grid](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1260-shift-2d-grid/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Hash Table
