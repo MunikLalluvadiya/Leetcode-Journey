@@ -1,13 +1,13 @@
 class Solution:
-    def numberOfLines(self, sidths: List[int], s: str) -> List[int]:
+    def numberOfLines(self, widths: List[int], s: str) -> List[int]:
         line = 1  
-        temp = 0
+        sex = 0
 
         for i in s:
-            s = sidths[ord(i) - ord("a")]
-            if temp + s > 100:
+            w = widths[ord(i) - ord("a")]
+            if sex + w > 100:
                 line += 1
-                temp = 0
-            temp += s
+                sex = 0
+            sex += w
 
-        return [line, temp] 
+        return [line, sex] 
