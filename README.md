@@ -19,6 +19,7 @@
 | [1768-merge-strings-alternately](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2810-faulty-keyboard](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2810-faulty-keyboard/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -120,6 +121,7 @@
 | [0844-backspace-string-compare](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0844-backspace-string-compare/) | Easy |
 | [1260-shift-2d-grid](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1260-shift-2d-grid/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2810-faulty-keyboard](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2810-faulty-keyboard/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
