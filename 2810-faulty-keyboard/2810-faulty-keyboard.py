@@ -1,9 +1,9 @@
 class Solution:
     def finalString(self, s: str) -> str:
-        r = ""
+        m = ""
         for i in s:
             if i == "i":
-                r = r[::-1]
+                m = m[::-1]
             else:
-                r += i
-        return r
+                m += i
+        return m
