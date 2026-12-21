@@ -18,6 +18,7 @@
 | [1496-path-crossing](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1496-path-crossing/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2810-faulty-keyboard](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2810-faulty-keyboard/) | Easy |
 ## Stack
@@ -52,6 +53,7 @@
 | [0739-daily-temperatures](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0739-daily-temperatures/) | Medium |
 | [0806-number-of-lines-to-write-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0806-number-of-lines-to-write-string/) | Easy |
 | [1260-shift-2d-grid](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1260-shift-2d-grid/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -120,6 +122,7 @@
 | [0657-robot-return-to-origin](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0844-backspace-string-compare](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0844-backspace-string-compare/) | Easy |
 | [1260-shift-2d-grid](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1260-shift-2d-grid/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2810-faulty-keyboard](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2810-faulty-keyboard/) | Easy |
 ## Dynamic Programming
