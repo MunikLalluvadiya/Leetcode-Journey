@@ -1,7 +1,7 @@
 class Solution:
-    def digitCount(self, m: str) -> bool:
-        for i in range(len(m)):
-            if m.count(str(i)) == int(m[i]):
+    def digitCount(self, k: str) -> bool:
+        for i in range(len(k)):
+            if k.count(str(i)) == int(k[i]):
                 pass
             else:
                 return(False)
