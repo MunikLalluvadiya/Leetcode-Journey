@@ -19,6 +19,7 @@
 | [1768-merge-strings-alternately](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2810-faulty-keyboard](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2810-faulty-keyboard/) | Easy |
 ## Stack
@@ -69,6 +70,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0771-jewels-and-stones](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0771-jewels-and-stones/) | Easy |
 | [1496-path-crossing](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1496-path-crossing/) | Easy |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -192,4 +194,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0070-climbing-stairs/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
 <!---LeetCode Topics End-->
