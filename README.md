@@ -15,6 +15,7 @@
 | [0806-number-of-lines-to-write-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0806-number-of-lines-to-write-string/) | Easy |
 | [0844-backspace-string-compare](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0844-backspace-string-compare/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1108-defanging-an-ip-address/) | Easy |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1496-path-crossing](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1496-path-crossing/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
@@ -186,6 +187,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
