@@ -7,7 +7,7 @@ class Solution:
         x_max = len(board)-1
         y_max = len(board[0])-1
 
-        old = [row[:] for row in board] 
+        old_mtx = [row[:] for row in board] 
 
         for x in range(len(board)): 
             for y in range(len(board[x])):
@@ -17,42 +17,42 @@ class Solution:
                 if x-1 < 0 or y-1 < 0 or x-1 > x_max or y-1 > y_max:
                     pass
                 else:
-                    temp.append(old[x-1][y-1]) # left up crnr
+                    temp.append(old_mtx[x-1][y-1]) # left up crnr
 
                 if x+1 < 0 or y+1 < 0 or x+1 > x_max or y+1 > y_max:
                     pass
                 else:
-                    temp.append(old[x+1][y+1]) # right down crnr
+                    temp.append(old_mtx[x+1][y+1]) # right down crnr
 
                 if x-1 < 0 or y+1 < 0 or x-1 > x_max or y+1 > y_max:
                     pass
                 else:
-                    temp.append(old[x-1][y+1]) # right up crnr
+                    temp.append(old_mtx[x-1][y+1]) # right up crnr
 
                 if x+1 < 0 or y-1 < 0 or x+1 > x_max or y-1 > y_max:
                     pass
                 else:
-                    temp.append(old[x+1][y-1]) # left down crnr
+                    temp.append(old_mtx[x+1][y-1]) # left down crnr
 
                 if x-1 < 0 or y < 0 or x-1 > x_max or y > y_max:
                     pass
                 else:
-                    temp.append(old[x-1][y])   # up
+                    temp.append(old_mtx[x-1][y])   # up
                 
                 if x < 0 or y-1 < 0 or x > x_max or y-1 > y_max:
                     pass
                 else:
-                    temp.append(old[x][y-1])   # left
+                    temp.append(old_mtx[x][y-1])   # left
                 
                 if x+1 < 0 or y < 0 or x+1 > x_max or y > y_max:
                     pass
                 else:
-                    temp.append(old[x+1][y])   # bottom
+                    temp.append(old_mtx[x+1][y])   # bottom
                 
                 if x < 0 or y+1 < 0 or x > x_max or y+1 > y_max:
                     pass
                 else:
-                    temp.append(old[x][y+1])   # right
+                    temp.append(old_mtx[x][y+1])   # right
                 
 
                 count_one = temp.count(1)
