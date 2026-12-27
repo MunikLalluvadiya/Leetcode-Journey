@@ -50,6 +50,7 @@
 | [0066-plus-one](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0066-plus-one/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0136-single-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0136-single-number/) | Easy |
+| [0289-game-of-life](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0289-game-of-life/) | Medium |
 | [0495-teemo-attacking](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0495-teemo-attacking/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0739-daily-temperatures](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0739-daily-temperatures/) | Medium |
@@ -117,10 +118,12 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0289-game-of-life](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0289-game-of-life/) | Medium |
 | [1260-shift-2d-grid](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1260-shift-2d-grid/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0289-game-of-life](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0289-game-of-life/) | Medium |
 | [0495-teemo-attacking](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0495-teemo-attacking/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0844-backspace-string-compare](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0844-backspace-string-compare/) | Easy |
