@@ -1,12 +1,12 @@
 class Solution:
-    def isValidSudoku(self, board: List[List[str]]) -> bool:
+    def isValidSudoku(self, munikgajjar: List[List[str]]) -> bool:
         rows  = [set() for _ in range(9)]
         cols  = [set() for _ in range(9)]
         boxes = [set() for _ in range(9)]
 
         for r in range(9):
             for c in range(9):
-                val = board[r][c]
+                val = munikgajjar[r][c]
                 if val == ".":
                     continue                      # khaali cell, kuch check nahi karna
 
