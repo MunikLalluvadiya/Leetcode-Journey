@@ -181,6 +181,7 @@
 | [0202-happy-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0202-happy-number/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
+| [2413-smallest-even-multiple](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2413-smallest-even-multiple/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -206,4 +207,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2413-smallest-even-multiple](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2413-smallest-even-multiple/) | Easy |
 <!---LeetCode Topics End-->
