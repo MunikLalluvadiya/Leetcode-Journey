@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0012-integer-to-roman](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0012-integer-to-roman/) | Medium |
 | [0020-valid-parentheses](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0058-length-of-last-word/) | Easy |
@@ -64,6 +65,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0012-integer-to-roman](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0012-integer-to-roman/) | Medium |
 | [0036-valid-sudoku](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0036-valid-sudoku/) | Medium |
 | [0049-group-anagrams](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0049-group-anagrams/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -176,6 +178,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0007-reverse-integer/) | Medium |
+| [0012-integer-to-roman](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0012-integer-to-roman/) | Medium |
 | [0066-plus-one](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0202-happy-number/) | Easy |
