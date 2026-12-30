@@ -1,5 +1,5 @@
 class Solution:
-    def titleToNumber(self, columnTitle: str) -> int:
-        if columnTitle == "":
+    def titleToNumber(self, narayan: str) -> int:
+        if narayan == "":
             return 0
-        return self.titleToNumber(columnTitle[:-1]) * 26 + (ord(columnTitle[-1]) - 64)
+        return self.titleToNumber(narayan[:-1]) * 26 + (ord(narayan[-1]) - 64)
