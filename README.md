@@ -9,6 +9,7 @@
 | [0020-valid-parentheses](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0058-length-of-last-word/) | Easy |
+| [0171-excel-sheet-column-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0205-isomorphic-strings/) | Easy |
 | [0394-decode-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0394-decode-string/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0657-robot-return-to-origin/) | Easy |
@@ -181,6 +182,7 @@
 | [0012-integer-to-roman](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0012-integer-to-roman/) | Medium |
 | [0066-plus-one](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0070-climbing-stairs/) | Easy |
+| [0171-excel-sheet-column-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0202-happy-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0202-happy-number/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
