@@ -12,6 +12,7 @@
 | [0171-excel-sheet-column-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0205-isomorphic-strings/) | Easy |
 | [0394-decode-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0394-decode-string/) | Medium |
+| [0551-student-attendance-record-i](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0551-student-attendance-record-i/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0771-jewels-and-stones](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0771-jewels-and-stones/) | Easy |
 | [0806-number-of-lines-to-write-string](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0806-number-of-lines-to-write-string/) | Easy |
