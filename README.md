@@ -187,11 +187,13 @@
 | [0202-happy-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0202-happy-number/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2413-smallest-even-multiple/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0049-group-anagrams/) | Medium |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -217,4 +219,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2413-smallest-even-multiple](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2413-smallest-even-multiple/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 <!---LeetCode Topics End-->
