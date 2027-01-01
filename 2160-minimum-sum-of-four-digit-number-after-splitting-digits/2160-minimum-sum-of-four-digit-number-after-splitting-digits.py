@@ -1,12 +1,12 @@
 class Solution:
     def minimumSum(self, num: int) -> int:
-        ans = []
+        ksksksksks = []
         while num != 0:
             last = num % 10
-            ans.append(last)
+            ksksksksks.append(last)
             num //= 10
 
-        ans.sort()                           
-        new1 = ans[0] * 10 + ans[2]          
-        new2 = ans[1] * 10 + ans[3]       
+        ksksksksks.sort()                           
+        new1 = ksksksksks[0] * 10 + ksksksksks[2]          
+        new2 = ksksksksks[1] * 10 + ksksksksks[3]       
         return new1 + new2
