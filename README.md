@@ -130,6 +130,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0258-add-digits/) | Easy |
 | [0289-game-of-life](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0289-game-of-life/) | Medium |
 | [0495-teemo-attacking](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0495-teemo-attacking/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0657-robot-return-to-origin/) | Easy |
@@ -185,6 +186,7 @@
 | [0070-climbing-stairs](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0070-climbing-stairs/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0202-happy-number](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0202-happy-number/) | Easy |
+| [0258-add-digits](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0258-add-digits/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
@@ -218,6 +220,7 @@
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/0258-add-digits/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/MunikLalluvadiya/Leetcode-Journey/tree/main/2413-smallest-even-multiple/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
